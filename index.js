@@ -5,7 +5,7 @@ import merge from '@trenskow/merge';
 import CustomPromise from '@trenskow/custom-promise';
 import streamReader from '@trenskow/stream-reader';
 import { isReadableStream } from 'is-stream';
-import methods from 'methods';
+import { methods } from 'methods';
 import caseit from '@trenskow/caseit';
 import ApiError from '@trenskow/api-error';
 
