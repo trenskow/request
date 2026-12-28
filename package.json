@@ -26,11 +26,11 @@
 	},
 	"homepage": "https://github.com/trenskow/request#readme",
 	"dependencies": {
-		"@trenskow/api-error": "^2.5.94",
+		"@trenskow/api-error": "^2.5.95",
 		"@trenskow/caseit": "^1.4.37",
 		"@trenskow/custom-promise": "^0.13.34",
 		"@trenskow/merge": "^0.1.73",
-		"@trenskow/stream-reader": "^0.2.36",
+		"@trenskow/stream-reader": "^0.2.37",
 		"axios": "^1.23.0",
 		"browser-or-node": "^3.0.0",
 		"is-stream": "^4.0.1",
