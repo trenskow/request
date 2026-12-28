@@ -29,7 +29,7 @@
 		"@trenskow/api-error": "^2.5.94",
 		"@trenskow/caseit": "^1.4.37",
 		"@trenskow/custom-promise": "^0.13.34",
-		"@trenskow/merge": "^0.1.72",
+		"@trenskow/merge": "^0.1.73",
 		"@trenskow/stream-reader": "^0.2.36",
 		"axios": "^1.23.0",
 		"browser-or-node": "^3.0.0",
