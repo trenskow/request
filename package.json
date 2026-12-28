@@ -26,7 +26,7 @@
 	},
 	"homepage": "https://github.com/trenskow/request#readme",
 	"dependencies": {
-		"@trenskow/api-error": "^2.5.95",
+		"@trenskow/api-error": "^2.5.96",
 		"@trenskow/caseit": "^1.4.37",
 		"@trenskow/custom-promise": "^0.13.34",
 		"@trenskow/merge": "^0.1.73",
