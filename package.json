@@ -26,12 +26,12 @@
 	},
 	"homepage": "https://github.com/trenskow/request#readme",
 	"dependencies": {
-		"@trenskow/api-error": "^2.5.93",
-		"@trenskow/caseit": "^1.4.36",
-		"@trenskow/custom-promise": "^0.13.33",
+		"@trenskow/api-error": "^2.5.94",
+		"@trenskow/caseit": "^1.4.37",
+		"@trenskow/custom-promise": "^0.13.34",
 		"@trenskow/merge": "^0.1.72",
 		"@trenskow/stream-reader": "^0.2.36",
-		"axios": "^1.22.0",
+		"axios": "^1.23.0",
 		"browser-or-node": "^3.0.0",
 		"is-stream": "^4.0.1",
 		"methods": "^2.0.0"
@@ -40,6 +40,6 @@
 		"@eslint/eslintrc": "^3.3.7",
 		"@eslint/js": "^10.0.1",
 		"eslint": "^10.17.0",
-		"globals": "^17.15.0"
+		"globals": "^17.15.1"
 	}
 }
